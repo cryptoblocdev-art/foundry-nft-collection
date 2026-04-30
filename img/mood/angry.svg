@@ -1,0 +1,12 @@
+<svg viewBox="0 0 200 200" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#3A0D0D"/>
+  <circle cx="100" cy="100" r="72" fill="#E63946" stroke="#111" stroke-width="4"/>
+  <path d="M55 65 L88 78" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M145 65 L112 78" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="75" cy="88" r="8" fill="#111"/>
+  <circle cx="125" cy="88" r="8" fill="#111"/>
+  <path d="M65 140 Q100 118 135 140" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M34 34 L45 10 L56 34 Z" fill="#FFB703"/>
+  <path d="M144 34 L155 10 L166 34 Z" fill="#FFB703"/>
+  <text x="100" y="188" text-anchor="middle" font-size="16" fill="#fff" font-family="Arial">Angry</text>
+</svg>

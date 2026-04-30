@@ -1,0 +1,26 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+broadcast/
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Coverage and reports
+coverage/
+lcov.info
+gas-report.txt
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Local scratch/session files
+.codex
+hello.txt
+
+# Dependencies generated outside Foundry submodules
+node_modules/

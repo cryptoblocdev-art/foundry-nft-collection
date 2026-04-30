@@ -1,0 +1,19 @@
+{
+  "name": "Tribe Ape #0003 - Orange Bubblegum",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmSYaMMJmyyddXp7KWPaaQRMz5wbU1o42XHSuMQWZSmRAW",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0003"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Orange Bubblegum"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}

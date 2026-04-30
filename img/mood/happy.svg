@@ -1,0 +1,10 @@
+<svg viewBox="0 0 200 200" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#87CEEB"/>
+  <circle cx="100" cy="100" r="72" fill="#FFD93D" stroke="#111" stroke-width="4"/>
+  <circle cx="75" cy="82" r="10" fill="#111"/>
+  <circle cx="125" cy="82" r="10" fill="#111"/>
+  <path d="M60 118 Q100 155 140 118" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="55" cy="105" r="8" fill="#FF9AA2" opacity="0.75"/>
+  <circle cx="145" cy="105" r="8" fill="#FF9AA2" opacity="0.75"/>
+  <text x="100" y="188" text-anchor="middle" font-size="16" fill="#111" font-family="Arial">Happy</text>
+</svg>

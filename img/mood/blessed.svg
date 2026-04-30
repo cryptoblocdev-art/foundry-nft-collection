@@ -1,0 +1,12 @@
+<svg viewBox="0 0 200 200" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#FFF3B0"/>
+  <circle cx="100" cy="100" r="82" fill="#FFD700" opacity="0.35"/>
+  <circle cx="100" cy="100" r="72" fill="#FFE066" stroke="#111" stroke-width="4"/>
+  <ellipse cx="100" cy="36" rx="42" ry="13" fill="none" stroke="#F4A261" stroke-width="6"/>
+  <circle cx="75" cy="88" r="9" fill="#111"/>
+  <circle cx="125" cy="88" r="9" fill="#111"/>
+  <path d="M65 121 Q100 148 135 121" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M42 105 C32 88 44 70 60 78" fill="none" stroke="#F4A261" stroke-width="5" stroke-linecap="round"/>
+  <path d="M158 105 C168 88 156 70 140 78" fill="none" stroke="#F4A261" stroke-width="5" stroke-linecap="round"/>
+  <text x="100" y="188" text-anchor="middle" font-size="16" fill="#111" font-family="Arial">Blessed</text>
+</svg>

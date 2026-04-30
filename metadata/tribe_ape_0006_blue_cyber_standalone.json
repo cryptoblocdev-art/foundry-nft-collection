@@ -1,0 +1,19 @@
+{
+  "name": "Tribe Ape #0006 - Blue Cyber",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmeQoKqgES1R1gs5SwfDvwXi7UN8VroCc6YpMNQjnXAuY6",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0006"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Blue Cyber"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}

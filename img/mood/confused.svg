@@ -1,0 +1,9 @@
+<svg viewBox="0 0 200 200" width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#2D1B4E"/>
+  <circle cx="100" cy="100" r="72" fill="#B388FF" stroke="#111" stroke-width="4"/>
+  <path d="M62 82 C72 70 86 94 72 104 C62 112 76 124 86 112" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M114 82 C124 70 138 94 124 104 C114 112 128 124 138 112" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 140 Q100 130 130 140" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <text x="100" y="48" text-anchor="middle" font-size="34" font-weight="bold" fill="#fff" font-family="Arial">?</text>
+  <text x="100" y="188" text-anchor="middle" font-size="16" fill="#fff" font-family="Arial">Confused</text>
+</svg>

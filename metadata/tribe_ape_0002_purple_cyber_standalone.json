@@ -1,0 +1,20 @@
+{
+  "name": "Tribe Ape #0002 - Purple Cyber",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmarbhRjyiLbow3kpcFYPYT8oYwMEFwGtLuzANv39DScqJ",
+  
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0002"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Purple Cyber"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}

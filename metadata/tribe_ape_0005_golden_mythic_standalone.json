@@ -1,0 +1,19 @@
+{
+  "name": "Tribe Ape #0005 - Golden Mythic",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmXpLBGaNdHom93bbMQ9s7xzVTt1rr8Ufw6tNCkMwBTkAe",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0005"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Golden Mythic"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}

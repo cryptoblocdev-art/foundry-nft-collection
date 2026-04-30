@@ -1,0 +1,19 @@
+{
+  "name": "Tribe Ape #0004 - Teal King",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmdQM4RQwTGmU88CCbLk9aCx9kFareaHGibvPqK1AXiAoa",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0004"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Teal King"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}

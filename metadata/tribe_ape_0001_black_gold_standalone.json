@@ -1,0 +1,19 @@
+{
+  "name": "Tribe Ape #0001 - Black Gold",
+  "description": "A standalone Tribe Ape NFT from the Tribe collection.",
+  "image": "ipfs://QmRxe8pw5MtYsRSWtFzVb6Nj4Ky24XBRvBmzZhYArAA5kx",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "0001"
+    },
+    {
+      "trait_type": "Style",
+      "value": "Black Gold"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Tribe Ape"
+    }
+  ]
+}
